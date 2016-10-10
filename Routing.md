@@ -1,0 +1,1 @@
+Semua strategi forwarding membutuhkan pengetahuan tentang di mana Minat dapat diteruskan (Forwarding Information Base).
