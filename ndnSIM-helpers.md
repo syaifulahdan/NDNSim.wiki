@@ -1,9 +1,11 @@
-**StackHelper** adalah komponen yang sangat penting dari ndnSIM, terutama untuk menulis skenario simulasi. Berikut ini ikhtisar pembantu dan penggunaan dasar mereka.
+**StackHelper** adalah komponen yang sangat penting dari ndnSIM, terutama untuk menulis skenario simulasi. Berikut ini ikhtisar helper dan penggunaan dasar mereka.
 
-Example:
+**Example:**
 
-`StackHelper ndnHelper;
-> NodeContainer nodes;
-...
-ndnHelper.Install(nodes);
-`
+`StackHelper ndnHelper;`
+
+ `NodeContainer nodes;`
+
+`...`
+
+`ndnHelper.Install(nodes);`
