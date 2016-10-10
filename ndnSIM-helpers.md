@@ -2,7 +2,7 @@
 
 Example:
 
-StackHelper ndnHelper;
+`StackHelper ndnHelper;
 NodeContainer nodes;
 ...
-ndnHelper.Install(nodes);
+ndnHelper.Install(nodes);`
