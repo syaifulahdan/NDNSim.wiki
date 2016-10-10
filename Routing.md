@@ -12,11 +12,15 @@ Cara Menambahkan rute ke FIB manual:
 
 
 ***
-Ptr<Node> node = ...     // some node
-std::string prefix = ... // some prefix
-Ptr<ndn::Face> face = ... // NDN face that belongs to the node and through which prefix is accessible
-int32_t metric = ...     // some routing metric
-FibHelper::AddRoute(node, prefix, face, metric);
+Ptr<Node> node = ...     _// some node__
+
+std::string prefix = ... _// some prefix__
+
+Ptr<ndn::Face> face = ... _// NDN face that belongs to the node and through which prefix is accessible__
+
+int32_t metric = ...     _// some routing metric__
+
+FibHelper::AddRoute(node, prefix, face, metric);__
 
 ***
 
