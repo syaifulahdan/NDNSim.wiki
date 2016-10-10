@@ -9,3 +9,14 @@ FIB helper akan berinteraksi dengan FIB Manajer dari NFD dengan mengirimkan peri
 
 Cara Menambahkan rute ke FIB manual:
 
+
+
+***
+Ptr<Node> node = ...     // some node
+std::string prefix = ... // some prefix
+Ptr<ndn::Face> face = ... // NDN face that belongs to the node and through which prefix is accessible
+int32_t metric = ...     // some routing metric
+FibHelper::AddRoute(node, prefix, face, metric);
+
+***
+
