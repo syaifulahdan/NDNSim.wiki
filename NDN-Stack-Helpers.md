@@ -1,0 +1,1 @@
+StackHelper digunakan untuk menginstal ndnSIM Network Stack pada node yang diminta, serta untuk menyediakan cara yang mudah mengkonfigurasi beberapa parameter penting dari simulasi NDN.
