@@ -3,7 +3,7 @@
 Example:
 
 `StackHelper ndnHelper;
-NodeContainer nodes;
+> NodeContainer nodes;
 ...
 ndnHelper.Install(nodes);
 `
